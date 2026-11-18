@@ -2,7 +2,7 @@
 
 **Business Understanding**
 The business under review is a UK-based commercial MRO (Maintenance, Repair, and Overhaul) provider in the Aerospace Industry which is faced with the challenge of understanding how its customers' complaints data can be analysed to discover patterns. The aim here is to answer three major business questions which are:
-*	What is the correction between the customers’ fault notification and the expert’s maintenance action performed on failed parts?
+*	What is the connection between the customers’ fault notification and the expert’s maintenance action performed on failed parts?
 *	How can the MRO (maintenance repair and overhaul) turn-around time be increased through the prediction of maintenance action?
 *	How can the expert action and decision-making for MRO be supported intelligently?
 
